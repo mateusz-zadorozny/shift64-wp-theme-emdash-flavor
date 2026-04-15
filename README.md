@@ -4,7 +4,7 @@ Hand-coded WordPress theme used as the **control site** in the *EmDash vs WordPr
 
 - **Article:** [I Bought the Domain Before I Ran the Test. EmDash Still Lost to WordPress.](https://shift64.com/blog/emdash-cms-vs-wordpress-honest-benchmark)
 - **Live site:** [emdash.pl](https://emdash.pl)
-- **Companion repo (EmDash subject-site):** [shift64-emdash-cms-benchmark](https://github.com/shift64/shift64-emdash-cms-benchmark) — contains the EmDash side of the comparison, the `perf/server-defer-widgets` optimization branch, and the full `/benchmark/` folder with the raw data, analysis scripts, and the 4,732-measurement report.
+- **Companion repo (EmDash subject-site):** [shift64-emdash-cms-benchmark](https://github.com/mateusz-zadorozny/shift64-emdash-cms-benchmark) — contains the EmDash side of the comparison, the `perf/server-defer-widgets` optimization branch, and the full `/benchmark/` folder with the raw data, analysis scripts, and the 4,732-measurement report.
 
 ---
 
@@ -33,7 +33,7 @@ Live Query Monitor numbers on production (`emdash.pl`):
 | Object Cache hit rate | 93.3% | 95.1% |
 | Opcode Cache | Zend OPcache | Zend OPcache |
 
-In the full benchmark (curl-measured TTFB, server processing only), this theme averages **84 ms mean / 69 ms median** over 2,366 measurements — vs EmDash's 543 ms / 543 ms baseline on identical content. See the [benchmark report](https://github.com/shift64/shift64-emdash-cms-benchmark/blob/main/benchmark/report-v2.md) for the full breakdown and the [article](https://shift64.com/blog/emdash-cms-vs-wordpress-honest-benchmark) for the interpretation.
+In the full benchmark (curl-measured TTFB, server processing only), this theme averages **84 ms mean / 69 ms median** over 2,366 measurements — vs EmDash's 543 ms / 543 ms baseline on identical content. See the [benchmark report](https://github.com/mateusz-zadorozny/shift64-emdash-cms-benchmark/blob/main/benchmark/report-v2.md) for the full breakdown and the [article](https://shift64.com/blog/emdash-cms-vs-wordpress-honest-benchmark) for the interpretation.
 
 ## Files
 
