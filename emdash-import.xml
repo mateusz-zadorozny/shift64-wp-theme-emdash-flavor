@@ -1,0 +1,691 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+  <title>EmDash CMS Polska</title>
+  <link>http://cloud-cache.local</link>
+  <description>Nowoczesny CMS od Cloudflare — open source alternatywa dla WordPress</description>
+  <language>pl-PL</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>http://cloud-cache.local</wp:base_site_url>
+  <wp:base_blog_url>http://cloud-cache.local</wp:base_blog_url>
+
+  <wp:author>
+    <wp:author_id>1</wp:author_id>
+    <wp:author_login>admin</wp:author_login>
+    <wp:author_display_name><![CDATA[Mateusz Zadorożny]]></wp:author_display_name>
+  </wp:author>
+
+  <wp:category>
+    <wp:term_id>100</wp:term_id>
+    <wp:category_nicename>wprowadzenie</wp:category_nicename>
+    <wp:cat_name><![CDATA[Wprowadzenie]]></wp:cat_name>
+  </wp:category>
+  <wp:category>
+    <wp:term_id>101</wp:term_id>
+    <wp:category_nicename>poradniki</wp:category_nicename>
+    <wp:cat_name><![CDATA[Poradniki]]></wp:cat_name>
+  </wp:category>
+  <wp:category>
+    <wp:term_id>102</wp:term_id>
+    <wp:category_nicename>porownania</wp:category_nicename>
+    <wp:cat_name><![CDATA[Porównania]]></wp:cat_name>
+  </wp:category>
+  <wp:category>
+    <wp:term_id>103</wp:term_id>
+    <wp:category_nicename>technologia</wp:category_nicename>
+    <wp:cat_name><![CDATA[Technologia]]></wp:cat_name>
+  </wp:category>
+  <wp:tag>
+    <wp:term_id>200</wp:term_id>
+    <wp:tag_slug>emdash</wp:tag_slug>
+    <wp:tag_name><![CDATA[EmDash]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>201</wp:term_id>
+    <wp:tag_slug>wordpress</wp:tag_slug>
+    <wp:tag_name><![CDATA[WordPress]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>202</wp:term_id>
+    <wp:tag_slug>cloudflare</wp:tag_slug>
+    <wp:tag_name><![CDATA[Cloudflare]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>203</wp:term_id>
+    <wp:tag_slug>serverless</wp:tag_slug>
+    <wp:tag_name><![CDATA[Serverless]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>204</wp:term_id>
+    <wp:tag_slug>open-source</wp:tag_slug>
+    <wp:tag_name><![CDATA[Open Source]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>205</wp:term_id>
+    <wp:tag_slug>bezpieczenstwo</wp:tag_slug>
+    <wp:tag_name><![CDATA[Bezpieczeństwo]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>206</wp:term_id>
+    <wp:tag_slug>migracja</wp:tag_slug>
+    <wp:tag_name><![CDATA[Migracja]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>207</wp:term_id>
+    <wp:tag_slug>astro</wp:tag_slug>
+    <wp:tag_name><![CDATA[Astro]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>208</wp:term_id>
+    <wp:tag_slug>typescript</wp:tag_slug>
+    <wp:tag_name><![CDATA[TypeScript]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>209</wp:term_id>
+    <wp:tag_slug>ai</wp:tag_slug>
+    <wp:tag_name><![CDATA[AI]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>210</wp:term_id>
+    <wp:tag_slug>wtyczki</wp:tag_slug>
+    <wp:tag_name><![CDATA[Wtyczki]]></wp:tag_name>
+  </wp:tag>
+
+  <item>
+    <title><![CDATA[O EmDash CMS]]></title>
+    <link>http://cloud-cache.local/o-emdash/</link>
+    <pubDate>Thu, 13 Mar 2025 10:00:00 +0000</pubDate>
+    <dc:creator>admin</dc:creator>
+    <content:encoded><![CDATA[<p>Witamy na emdash.pl — polskiej stronie poświęconej <strong>EmDash CMS</strong>, nowoczesnemu systemowi zarządzania treścią stworzonemu przez Cloudflare. Naszą misją jest dostarczanie polskojęzycznych materiałów, poradników i aktualności o tym przełomowym CMS-ie.</p>
+<h2>Czym jest EmDash?</h2>
+<p>EmDash to w pełni open source&#x27;owy CMS napisany od podstaw w TypeScript. Działa na frameworku Astro i jest zoptymalizowany pod Cloudflare Workers — co oznacza, że jest serverless, szybki i skalowalny. EmDash został stworzony jako nowoczesna alternatywa dla WordPress, z naciskiem na bezpieczeństwo wtyczek, natywną obsługę AI i wbudowany system płatności.</p>
+<h2>O autorze</h2>
+<p>Stronę prowadzi <strong>Mateusz Zadorożny</strong> — programista i konsultant web, założyciel shift64.com. Specjalizuje się w nowoczesnych technologiach webowych, systemach CMS i automatyzacji procesów deweloperskich.</p>
+<p>Strona jest zbudowana na EmDash CMS i Astro, hostowana na Cloudflare Workers. Kod źródłowy jest otwarty — jeśli chcesz zobaczyć, jak to działa pod maską, zapraszamy do repozytorium.</p>
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>1001</wp:post_id>
+    <wp:post_date>2025-03-13 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-13 09:00:00</wp:post_date_gmt>
+    <wp:post_name>o-emdash</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>page</wp:post_type>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+  </item>
+
+  <item>
+    <title><![CDATA[Co to jest EmDash CMS? Kompletny przewodnik po nowym CMS od Cloudflare]]></title>
+    <link>http://cloud-cache.local/co-to-jest-emdash-cms/</link>
+    <pubDate>Sat, 15 Mar 2025 10:00:00 +0100</pubDate>
+    <dc:creator>admin</dc:creator>
+    <content:encoded><![CDATA[<p>EmDash CMS to zupełnie nowy system zarządzania treścią (CMS), stworzony od podstaw przez zespół <strong>Cloudflare</strong>. W przeciwieństwie do WordPress, który powstał ponad 20 lat temu w erze tradycyjnych serwerów, EmDash został zaprojektowany z myślą o nowoczesnym internecie — serverless, edge computing i natywnej obsłudze sztucznej inteligencji.</p>
+<p>Cały system jest napisany w TypeScript i zbudowany na frameworku Astro 6.0. Działa natywnie na Cloudflare Workers (izolaty v8), ale można go uruchomić na dowolnym serwerze Node.js. Jest w pełni open source na licencji MIT — czyli bardziej liberalnej niż GPL WordPress.</p>
+<h2>Kluczowe cechy EmDash CMS</h2>
+<p>Najważniejszą innowacją EmDash jest <strong>sandboxowane wtyczki</strong>. W WordPress 96% luk bezpieczeństwa pochodzi z wtyczek — bo każda wtyczka ma pełny dostęp do bazy danych i systemu plików. W EmDash każda wtyczka działa w izolowanym środowisku (Dynamic Worker) i musi z góry zadeklarować, jakich uprawnień potrzebuje. To fundamentalna zmiana w podejściu do bezpieczeństwa CMS.</p>
+<p>EmDash oferuje również wbudowaną obsługę płatności przez protokół x402, natywną integrację z narzędziami AI (Agent Skills, MCP server), uwierzytelnianie passkey (bez haseł), system ról i uprawnień oraz pełne API do zarządzania treścią. Admin panel jest dostępny pod adresem /_emdash/admin i pozwala na wygodne zarządzanie wszystkimi aspektami strony.</p>
+<h2>Dla kogo jest EmDash?</h2>
+<p>EmDash jest skierowany przede wszystkim do deweloperów i zespołów, które szukają nowoczesnej alternatywy dla WordPress. Jeśli budujesz strony internetowe, blogi, portale treściowe lub sklepy z treściami premium — EmDash daje ci narzędzia, których WordPress nie oferuje: bezpieczne wtyczki, serverless deployment, natywne płatności i wsparcie AI. Projekt jest obecnie w fazie public beta (v0.1.0), ale już dziś można go używać do budowy stron produkcyjnych.</p>
+<h2>Jak zacząć?</h2>
+<p>Aby zainstalować EmDash, wystarczy uruchomić komendę npm create emdash@latest w terminalu. System przeprowadzi cię przez konfigurację i w kilka minut będziesz mieć działającą stronę z panelem administracyjnym. Możesz też skorzystać z przycisku deploy na Cloudflare, który uruchomi całą infrastrukturę jednym kliknięciem. O szczegółach instalacji piszemy w osobnym poradniku.</p>
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[EmDash CMS to nowoczesny, open source&#x27;owy system zarządzania treścią stworzony przez Cloudflare. Napisany w TypeScript, działający serverless — poznaj CMS, który ma zastąpić WordPress.]]></excerpt:encoded>
+    <wp:post_id>1002</wp:post_id>
+    <wp:post_date>2025-03-15 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-15 09:00:00</wp:post_date_gmt>
+    <wp:post_name>co-to-jest-emdash-cms</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <wp:comment_status>open</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <category domain="category" nicename="wprowadzenie"><![CDATA[Wprowadzenie]]></category>
+    <category domain="post_tag" nicename="emdash"><![CDATA[EmDash]]></category>
+    <category domain="post_tag" nicename="cloudflare"><![CDATA[Cloudflare]]></category>
+    <category domain="post_tag" nicename="open-source"><![CDATA[Open Source]]></category>
+    <wp:postmeta>
+      <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+      <wp:meta_value><![CDATA[https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&h=800&fit=crop]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Co to jest EmDash CMS? Kompletny przewodnik po now]]></title>
+    <wp:post_id>1003</wp:post_id>
+    <wp:post_date>2025-03-15 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-15 09:00:00</wp:post_date_gmt>
+    <wp:post_name>co-to-jest-emdash-cms-featured</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:post_parent>1002</wp:post_parent>
+    <wp:attachment_url>https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&h=800&fit=crop</wp:attachment_url>
+    <wp:postmeta>
+      <wp:meta_key>_wp_attached_file</wp:meta_key>
+      <wp:meta_value><![CDATA[co-to-jest-emdash-cms.jpg]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <item>
+    <title><![CDATA[EmDash CMS vs WordPress — szczegółowe porównanie systemów CMS]]></title>
+    <link>http://cloud-cache.local/emdash-vs-wordpress/</link>
+    <pubDate>Sun, 16 Mar 2025 10:00:00 +0100</pubDate>
+    <dc:creator>admin</dc:creator>
+    <content:encoded><![CDATA[<p>WordPress od ponad dwóch dekad dominuje rynek systemów zarządzania treścią. Obsługuje ponad 40% wszystkich stron w internecie. Ale świat się zmienił — gdy WordPress powstawał, AWS EC2 jeszcze nie istniał. <strong>EmDash CMS</strong> od Cloudflare to propozycja CMS-u zaprojektowanego od zera pod nowoczesną infrastrukturę. Jak wypada w bezpośrednim starciu?</p>
+<h2>Architektura: PHP vs TypeScript</h2>
+<p>WordPress jest napisany w PHP i wymaga tradycyjnego serwera (Apache/Nginx + MySQL/MariaDB). Każde żądanie uruchamia interpreter PHP, wykonuje zapytania do bazy i generuje HTML. EmDash działa na Cloudflare Workers — izolaty v8, które startują w milisekundach, bez zimnych startów typowych dla tradycyjnych serwerów. Baza danych to D1 (SQLite na edge), a pliki multimedialne przechowuje R2. Cały stack jest serverless — skaluje się do zera, gdy nikt nie odwiedza strony, i obsługuje miliony żądań, gdy ruch wzrasta.</p>
+<h2>Bezpieczeństwo wtyczek</h2>
+<p>To największa różnica między tymi systemami. W WordPress <strong>96% luk bezpieczeństwa pochodzi z wtyczek</strong>. Każda wtyczka ma pełny dostęp do bazy, systemu plików i może wykonywać dowolny kod PHP. W EmDash wtyczki działają w sandboxie — każda w osobnym izolowanym środowisku. Muszą zadeklarować uprawnienia (np. read:content, email:send), a administrator widzi te uprawnienia przed instalacją. Wtyczka do powiadomień nie może odczytać danych karty płatniczej, bo po prostu nie ma do nich dostępu.</p>
+<h2>Licencja i ekosystem</h2>
+<p>WordPress używa licencji GPL, co oznacza, że wszystkie wtyczki i motywy muszą być również GPL. EmDash jest na licencji MIT — bardziej liberalnej, pozwalającej na tworzenie wtyczek o dowolnej licencji, w tym zamkniętego źródła. To otwiera drzwi dla firm, które chcą tworzyć komercyjne rozwiązenia bez konieczności ujawniania kodu. Pod względem ekosystemu WordPress wygrywa ogromną przewagą — tysiące motywów i wtyczek. EmDash dopiero buduje swój marketplace, ale jego architektura daje fundament pod bezpieczniejszy i bardziej kontrolowany ekosystem.</p>
+<h2>Kiedy wybrać EmDash, a kiedy WordPress?</h2>
+<p>WordPress nadal jest dobrym wyborem, jeśli potrzebujesz ogromnego ekosystemu wtyczek i motywów gotowych do użycia od zaraz. EmDash to lepszy wybór, jeśli zależy ci na bezpieczeństwie, wydajności, nowoczesnym stacku technologicznym i nie boisz się pracy z kodem. Dla deweloperów, agencji i projektów, gdzie bezpieczeństwo i skalowalność są priorytetem, EmDash jest naturalnym następcą WordPress.</p>
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[Porównujemy EmDash CMS i WordPress pod kątem architektury, bezpieczeństwa, wydajności i możliwości. Który CMS wybrać w 2025 roku?]]></excerpt:encoded>
+    <wp:post_id>1004</wp:post_id>
+    <wp:post_date>2025-03-16 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-16 09:00:00</wp:post_date_gmt>
+    <wp:post_name>emdash-vs-wordpress</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <wp:comment_status>open</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <category domain="category" nicename="porownania"><![CDATA[Porównania]]></category>
+    <category domain="post_tag" nicename="emdash"><![CDATA[EmDash]]></category>
+    <category domain="post_tag" nicename="wordpress"><![CDATA[WordPress]]></category>
+    <wp:postmeta>
+      <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+      <wp:meta_value><![CDATA[https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=800&fit=crop]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[EmDash CMS vs WordPress — szczegółowe porównanie s]]></title>
+    <wp:post_id>1005</wp:post_id>
+    <wp:post_date>2025-03-16 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-16 09:00:00</wp:post_date_gmt>
+    <wp:post_name>emdash-vs-wordpress-featured</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:post_parent>1004</wp:post_parent>
+    <wp:attachment_url>https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=800&fit=crop</wp:attachment_url>
+    <wp:postmeta>
+      <wp:meta_key>_wp_attached_file</wp:meta_key>
+      <wp:meta_value><![CDATA[emdash-vs-wordpress.jpg]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <item>
+    <title><![CDATA[Jak zainstalować EmDash CMS? Instrukcja krok po kroku]]></title>
+    <link>http://cloud-cache.local/jak-zainstalowac-emdash-cms/</link>
+    <pubDate>Mon, 17 Mar 2025 10:00:00 +0100</pubDate>
+    <dc:creator>admin</dc:creator>
+    <content:encoded><![CDATA[<p>Instalacja EmDash CMS jest znacznie prostsza niż konfiguracja WordPress — nie potrzebujesz serwera, bazy MySQL ani PHP. Wystarczy Node.js i kilka komend w terminalu. W tym poradniku przeprowadzimy cię przez cały proces krok po kroku.</p>
+<h2>Wymagania systemowe</h2>
+<p>Do uruchomienia EmDash potrzebujesz: <strong>Node.js w wersji 18 lub nowszej</strong>, menedżera pakietów npm (lub pnpm/yarn) oraz terminala. Opcjonalnie — konta Cloudflare, jeśli chcesz deployować na Workers. Do pracy lokalnej konto Cloudflare nie jest wymagane — EmDash świetnie działa na zwykłym serwerze Node.js z bazą SQLite.</p>
+<h2>Instalacja lokalna</h2>
+<p>Aby stworzyć nowy projekt EmDash, uruchom w terminalu komendę: npm create emdash@latest. Kreator przeprowadzi cię przez wybór szablonu, nazwy projektu i konfiguracji. Po zakończeniu wejdź do katalogu projektu i uruchom npx emdash dev — serwer deweloperski wystartuje, zastosuje migracje bazy danych, załaduje dane startowe (seed) i wygeneruje typy TypeScript. Panel administracyjny będzie dostępny pod adresem http://localhost:4321/_emdash/admin.</p>
+<h2>Deployment na Cloudflare Workers</h2>
+<p>Najprostszy sposób to skorzystanie z przycisku Deploy to Cloudflare w repozytorium EmDash — uruchomi on cały stack jednym kliknięciem. Jeśli wolisz ręczną konfigurację, zainstaluj Wrangler CLI (npm install -g wrangler), zaloguj się do konta Cloudflare (wrangler login), a następnie uruchom npm run deploy z katalogu projektu. Wrangler automatycznie utworzy bazę D1, bucket R2 na media i wdroży aplikację na Workers. Twoja strona będzie dostępna pod adresem .workers.dev — możesz też podpiąć własną domenę w panelu Cloudflare.</p>
+<h2>Pierwsze kroki po instalacji</h2>
+<p>Po pierwszym uruchomieniu EmDash przeprowadzi cię przez tworzenie konta administratora z użyciem passkey (klucza biometrycznego lub sprzętowego — bez haseł!). Następnie możesz edytować ustawienia strony, tworzyć kolekcje treści, dodawać wpisy i strony oraz instalować wtyczki z marketplace. Plik seed/seed.json zawiera definicję schematu i przykładową treść — edytuj go, aby dostosować strukturę strony do swoich potrzeb.</p>
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[Kompletna instrukcja instalacji EmDash CMS — od wymagań systemowych, przez konfigurację lokale, aż po deployment na Cloudflare Workers.]]></excerpt:encoded>
+    <wp:post_id>1006</wp:post_id>
+    <wp:post_date>2025-03-17 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-17 09:00:00</wp:post_date_gmt>
+    <wp:post_name>jak-zainstalowac-emdash-cms</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <wp:comment_status>open</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <category domain="category" nicename="poradniki"><![CDATA[Poradniki]]></category>
+    <category domain="post_tag" nicename="emdash"><![CDATA[EmDash]]></category>
+    <category domain="post_tag" nicename="cloudflare"><![CDATA[Cloudflare]]></category>
+    <wp:postmeta>
+      <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+      <wp:meta_value><![CDATA[https://images.unsplash.com/photo-1629654297299-c8506221ca97?w=1200&h=800&fit=crop]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Jak zainstalować EmDash CMS? Instrukcja krok po kr]]></title>
+    <wp:post_id>1007</wp:post_id>
+    <wp:post_date>2025-03-17 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-17 09:00:00</wp:post_date_gmt>
+    <wp:post_name>jak-zainstalowac-emdash-cms-featured</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:post_parent>1006</wp:post_parent>
+    <wp:attachment_url>https://images.unsplash.com/photo-1629654297299-c8506221ca97?w=1200&h=800&fit=crop</wp:attachment_url>
+    <wp:postmeta>
+      <wp:meta_key>_wp_attached_file</wp:meta_key>
+      <wp:meta_value><![CDATA[jak-zainstalowac-emdash-cms.jpg]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <item>
+    <title><![CDATA[Bezpieczeństwo wtyczek w EmDash CMS — dlaczego to zmienia zasady gry]]></title>
+    <link>http://cloud-cache.local/bezpieczenstwo-wtyczek-emdash/</link>
+    <pubDate>Tue, 18 Mar 2025 10:00:00 +0100</pubDate>
+    <dc:creator>admin</dc:creator>
+    <content:encoded><![CDATA[<p>Jeśli kiedykolwiek zarządzałeś stroną na WordPress, wiesz, że aktualizacje wtyczek to ciągłe źródło stresu. Każda wtyczka może zawierać lukę, która otwiera drzwi do całej strony. To nie jest wyolbrzymienie — <strong>96% zgłaszanych luk bezpieczeństwa w ekosystemie WordPress pochodzi właśnie z wtyczek</strong>. EmDash CMS podchodzi do tego problemu fundamentalnie inaczej.</p>
+<h2>Problem WordPress: pełny dostęp dla każdej wtyczki</h2>
+<p>W WordPress każda zainstalowana wtyczka ma pełny dostęp do bazy danych, systemu plików i może wykonywać dowolny kod PHP na serwerze. Wtyczka do formularzy kontaktowych ma taki sam poziom dostępu jak wtyczka e-commerce obsługująca płatności. Nie ma żadnej izolacji — jedna źle napisana wtyczka może odczytać hasła użytkowników, zmodyfikować inne wtyczki, a nawet przejąć kontrolę nad całym serwerem.</p>
+<h2>Rozwiązanie EmDash: sandbox i deklarowane uprawnienia</h2>
+<p>EmDash wprowadza model inspirowany systemami mobilnymi (Android/iOS), gdzie każda aplikacja musi zadeklarować, jakich uprawnień potrzebuje. Każda wtyczka w EmDash działa w <strong>izolowanym środowisku (Dynamic Worker)</strong> i musi z góry określić swoje potrzeby w manifeście. Na przykład wtyczka wysyłająca powiadomienia email deklaruje tylko read:content i email:send. Nie może odczytać bazy użytkowników, zmodyfikować treści ani uzyskać dostępu do systemu plików — po prostu nie ma takich uprawnień.</p>
+<p>Administrator widzi pełną listę uprawnień przed instalacją wtyczki — podobnie jak w sklepie z aplikacjami na telefon. To transparentny model zaufania oparty na deklarowanych możliwościach, a nie na reputacji w marketplace. Dodatkowo wtyczki mogą mieć ograniczenia sieciowe — można określić, z jakimi domenami mogą się komunikować, co blokuje exfiltrację danych do nieautoryzowanych serwerów.</p>
+<h2>Co to oznacza w praktyce?</h2>
+<p>Dla właścicieli stron oznacza to koniec z nocnymi koszmarami o zhakowanych witrynach przez podatną wtyczkę. Dla deweloperów wtyczek — jasne zasady gry i możliwość tworzenia bezpiecznych rozwiązań bez obaw, że błąd w ich kodzie skompromituje całą infrastrukturę klienta. To fundamentalna zmiana w podejściu do bezpieczeństwa CMS i główny powód, dla którego wielu ekspertów wskazuje EmDash jako przyszłość zarządzania treścią.</p>
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[96% luk bezpieczeństwa WordPress pochodzi z wtyczek. EmDash CMS rozwiązuje ten problem od podstaw dzięki sandboxowanym wtyczkom i deklarowanym uprawnieniom.]]></excerpt:encoded>
+    <wp:post_id>1008</wp:post_id>
+    <wp:post_date>2025-03-18 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-18 09:00:00</wp:post_date_gmt>
+    <wp:post_name>bezpieczenstwo-wtyczek-emdash</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <wp:comment_status>open</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <category domain="category" nicename="technologia"><![CDATA[Technologia]]></category>
+    <category domain="post_tag" nicename="emdash"><![CDATA[EmDash]]></category>
+    <category domain="post_tag" nicename="bezpieczenstwo"><![CDATA[Bezpieczeństwo]]></category>
+    <category domain="post_tag" nicename="wordpress"><![CDATA[WordPress]]></category>
+    <category domain="post_tag" nicename="wtyczki"><![CDATA[Wtyczki]]></category>
+    <wp:postmeta>
+      <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+      <wp:meta_value><![CDATA[https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=1200&h=800&fit=crop]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Bezpieczeństwo wtyczek w EmDash CMS — dlaczego to ]]></title>
+    <wp:post_id>1009</wp:post_id>
+    <wp:post_date>2025-03-18 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-18 09:00:00</wp:post_date_gmt>
+    <wp:post_name>bezpieczenstwo-wtyczek-emdash-featured</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:post_parent>1008</wp:post_parent>
+    <wp:attachment_url>https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=1200&h=800&fit=crop</wp:attachment_url>
+    <wp:postmeta>
+      <wp:meta_key>_wp_attached_file</wp:meta_key>
+      <wp:meta_value><![CDATA[bezpieczenstwo-wtyczek-emdash.jpg]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <item>
+    <title><![CDATA[EmDash CMS na Cloudflare Workers — serverless CMS przyszłości]]></title>
+    <link>http://cloud-cache.local/emdash-serverless-cloudflare-workers/</link>
+    <pubDate>Wed, 19 Mar 2025 10:00:00 +0100</pubDate>
+    <dc:creator>admin</dc:creator>
+    <content:encoded><![CDATA[<p>Tradycyjne systemy CMS — WordPress, Drupal, Joomla — wymagają serwera, który działa 24/7. Nawet gdy nikt nie odwiedza strony, serwer konsumuje zasoby i generuje koszty. <strong>EmDash CMS</strong> to pierwszy poważny CMS, który działa natywnie jako serverless — na Cloudflare Workers. Co to oznacza w praktyce?</p>
+<h2>Czym są Cloudflare Workers?</h2>
+<p>Cloudflare Workers to platforma serverless oparta na izolacjach v8 — tym samym silniku JavaScript, który napędza Chrome. W przeciwieństwie do AWS Lambda, Workers nie mają zimnych startów — uruchamiają się w milisekundach. Działają na ponad 300 lokalizacjach edge na całym świecie, co oznacza, że twoja strona jest serwowana z najbliższego centrum danych do użytkownika. Czas odpowiedzi to dosłownie opóźnienie sieciowe do najbliższego węzła edge.</p>
+<h2>Stack technologiczny EmDash na Cloudflare</h2>
+<p>EmDash na Cloudflare korzysta z trzech głównych usług: <strong>Workers</strong> (logika aplikacji i renderowanie stron), <strong>D1</strong> (baza danych SQLite na edge) i <strong>R2</strong> (storage obiektowy dla mediów, kompatybilny z S3). Cały ten stack skaluje się automatycznie — od zera do milionów żądań — i płacisz tylko za faktyczne użycie CPU. Gdy strona nie ma ruchu, koszt wynosi zero.</p>
+<h2>Wydajność na krawędzi sieci</h2>
+<p>Dzięki architekturze edge, EmDash serwuje strony z lokalizacji najbliższej użytkownikowi. Użytkownik z Warszawy dostaje odpowiedź z europejskiego datacenter Cloudflare, nie z serwera w Stanach Zjednoczonych. To przekłada się na znacznie lepsze Core Web Vitals — szczególnie Time to First Byte (TTFB), który jest krytyczny dla SEO. W praktyce strony na EmDash + Cloudflare Workers ładują się błyskawicznie, co przekłada się na lepsze pozycje w Google i wyższy współczynnik konwersji.</p>
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[Jak EmDash CMS wykorzystuje Cloudflare Workers, D1 i R2 do dostarczania treści z edge&#x27;a? Wyjaśniamy architekturę serverless CMS.]]></excerpt:encoded>
+    <wp:post_id>1010</wp:post_id>
+    <wp:post_date>2025-03-19 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-19 09:00:00</wp:post_date_gmt>
+    <wp:post_name>emdash-serverless-cloudflare-workers</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <wp:comment_status>open</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <category domain="category" nicename="technologia"><![CDATA[Technologia]]></category>
+    <category domain="post_tag" nicename="emdash"><![CDATA[EmDash]]></category>
+    <category domain="post_tag" nicename="cloudflare"><![CDATA[Cloudflare]]></category>
+    <category domain="post_tag" nicename="serverless"><![CDATA[Serverless]]></category>
+    <wp:postmeta>
+      <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+      <wp:meta_value><![CDATA[https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=1200&h=800&fit=crop]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[EmDash CMS na Cloudflare Workers — serverless CMS ]]></title>
+    <wp:post_id>1011</wp:post_id>
+    <wp:post_date>2025-03-19 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-19 09:00:00</wp:post_date_gmt>
+    <wp:post_name>emdash-serverless-cloudflare-workers-featured</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:post_parent>1010</wp:post_parent>
+    <wp:attachment_url>https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=1200&h=800&fit=crop</wp:attachment_url>
+    <wp:postmeta>
+      <wp:meta_key>_wp_attached_file</wp:meta_key>
+      <wp:meta_value><![CDATA[emdash-serverless-cloudflare-workers.jpg]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <item>
+    <title><![CDATA[Migracja z WordPress do EmDash CMS — praktyczny poradnik]]></title>
+    <link>http://cloud-cache.local/migracja-z-wordpress-do-emdash/</link>
+    <pubDate>Thu, 20 Mar 2025 10:00:00 +0100</pubDate>
+    <dc:creator>admin</dc:creator>
+    <content:encoded><![CDATA[<p>Przeniesienie strony z WordPress do EmDash CMS może wydawać się dużym przedsięwzięciem, ale Cloudflare zadbał o to, by proces był możliwie prosty. EmDash oferuje dedykowane narzędzia migracji, które automatyzują większość pracy. Oto jak to zrobić krok po kroku.</p>
+<h2>Eksport danych z WordPress</h2>
+<p>EmDash obsługuje import plików WXR (WordPress eXtended RSS) — standardowy format eksportu WordPress. Aby wyeksportować dane, wejdź w panel WordPress → Narzędzia → Eksport i pobierz plik XML z całą treścią. Dla stron na WordPress.com dostępna jest wtyczka <strong>EmDash Exporter</strong>, która zapewnia bezpieczny eksport z uwzględnieniem mediów i metadanych.</p>
+<h2>Mapowanie treści</h2>
+<p>Narzędzie migracji automatycznie mapuje typy postów WordPress na kolekcje EmDash. Posty stają się wpisami w kolekcji «posts», strony trafiają do «pages», a custom post types są konwertowane na dedykowane kolekcje. Kategorie i tagi zostają zachowane jako taksonomie. Biblioteka mediów jest automatycznie migrowana do storage R2 na Cloudflare. Treść bloków Gutenberg jest konwertowana na format Portable Text, który EmDash używa natywnie.</p>
+<h2>Na co uważać?</h2>
+<p>Największe wyzwanie to wtyczki — funkcje realizowane przez wtyczki WordPress (formularze kontaktowe, SEO, cache) wymagają odpowiedników w ekosystemie EmDash. Marketplace EmDash rośnie, ale jeszcze nie ma tylu opcji co WordPress. Warto też pamiętać o przekierowaniach URL-i — struktura adresów może się różnić. Zaplanuj przekierowania 301 przed migracją, aby nie stracić pozycji w wyszukiwarkach. Dla skomplikowanych migracji z niestandardowymi blokami, EmDash oferuje Block Kit Agent Skill, który wspiera konwersję z pomocą AI.</p>
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[Jak przenieść stronę z WordPress do EmDash CMS? Omawiamy eksport treści, migrację mediów, mapowanie typów postów i najczęstsze pułapki.]]></excerpt:encoded>
+    <wp:post_id>1012</wp:post_id>
+    <wp:post_date>2025-03-20 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>migracja-z-wordpress-do-emdash</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <wp:comment_status>open</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <category domain="category" nicename="poradniki"><![CDATA[Poradniki]]></category>
+    <category domain="post_tag" nicename="emdash"><![CDATA[EmDash]]></category>
+    <category domain="post_tag" nicename="wordpress"><![CDATA[WordPress]]></category>
+    <category domain="post_tag" nicename="migracja"><![CDATA[Migracja]]></category>
+    <wp:postmeta>
+      <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+      <wp:meta_value><![CDATA[https://images.unsplash.com/photo-1506485338023-6ce5f36692df?w=1200&h=800&fit=crop]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Migracja z WordPress do EmDash CMS — praktyczny po]]></title>
+    <wp:post_id>1013</wp:post_id>
+    <wp:post_date>2025-03-20 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>migracja-z-wordpress-do-emdash-featured</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:post_parent>1012</wp:post_parent>
+    <wp:attachment_url>https://images.unsplash.com/photo-1506485338023-6ce5f36692df?w=1200&h=800&fit=crop</wp:attachment_url>
+    <wp:postmeta>
+      <wp:meta_key>_wp_attached_file</wp:meta_key>
+      <wp:meta_value><![CDATA[migracja-z-wordpress-do-emdash.jpg]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <item>
+    <title><![CDATA[EmDash CMS — open source na licencji MIT. Co to oznacza dla deweloperów?]]></title>
+    <link>http://cloud-cache.local/emdash-open-source-licencja-mit/</link>
+    <pubDate>Fri, 21 Mar 2025 10:00:00 +0100</pubDate>
+    <dc:creator>admin</dc:creator>
+    <content:encoded><![CDATA[<p>EmDash CMS jest «fully open source, MIT licensed» — tak opisuje go sam Cloudflare. Ale co to tak naprawdę oznacza i dlaczego wybór licencji MIT zamiast GPL (używanej przez WordPress) to istotna decyzja? Omówmy to z perspektywy dewelopera i firmy budującej produkty na tym CMS-ie.</p>
+<h2>MIT vs GPL — kluczowe różnice</h2>
+<p>Licencja <strong>GPL (General Public License)</strong>, którą używa WordPress, wymaga, aby wszelkie dzieła pochodne (w tym wtyczki i motywy) były również dystrybuowane na GPL. To oznacza, że nie możesz stworzyć wtyczki WordPress i sprzedawać jej jako zamknięte źródło — musisz udostępnić kod. Licencja <strong>MIT</strong> jest znacznie bardziej liberalna — pozwala na dowolne użycie, modyfikację i dystrybucję, bez obowiązku ujawniania kodu źródłowego. Możesz budować komercyjne wtyczki, zamknięte motywy i produkty SaaS na bazie EmDash bez żadnych ograniczeń licencyjnych.</p>
+<h2>Co to oznacza dla ekosystemu?</h2>
+<p>Liberalna licencja otwiera drzwi dla firm, które wcześniej nie chciały inwestować w ekosystem WordPress ze względu na ograniczenia GPL. Producenci oprogramowania mogą tworzyć premium wtyczki z zamkniętym kodem. Agencje mogą budować niestandardowe rozwiązenia dla klientów bez obaw o naruszenie licencji. Startup może zbudować produkt SaaS na bazie EmDash i nie musi udostępniać swojego kodu. W połączeniu z sandboxowanymi wtyczkami — gdzie kod i tak działa w izolacji — daje to zupełnie nowy model ekosystemu CMS.</p>
+<h2>Jak kontrybuować?</h2>
+<p>EmDash jest dostępny na GitHubie i aktywnie przyjmuje kontrybucje od społeczności. Możesz zgłaszać błędy, proponować funkcje, tworzyć pull requesty lub pisać wtyczki i motywy. Cloudflare zachęca do kontaktu przez emdash@cloudflare.com lub bezpośrednio przez GitHub Issues. Projekt jest w fazie early developer beta, więc teraz jest idealny moment, aby włączyć się w rozwój i mieć realny wpływ na kształt następcy WordPress.</p>
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[EmDash CMS jest w pełni open source na licencji MIT — bardziej liberalnej niż GPL WordPress. Wyjaśniamy, co to oznacza w praktyce i dlaczego ma to znaczenie.]]></excerpt:encoded>
+    <wp:post_id>1014</wp:post_id>
+    <wp:post_date>2025-03-21 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-21 09:00:00</wp:post_date_gmt>
+    <wp:post_name>emdash-open-source-licencja-mit</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <wp:comment_status>open</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <category domain="category" nicename="technologia"><![CDATA[Technologia]]></category>
+    <category domain="post_tag" nicename="emdash"><![CDATA[EmDash]]></category>
+    <category domain="post_tag" nicename="open-source"><![CDATA[Open Source]]></category>
+    <wp:postmeta>
+      <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+      <wp:meta_value><![CDATA[https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&h=800&fit=crop]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[EmDash CMS — open source na licencji MIT. Co to oz]]></title>
+    <wp:post_id>1015</wp:post_id>
+    <wp:post_date>2025-03-21 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-21 09:00:00</wp:post_date_gmt>
+    <wp:post_name>emdash-open-source-licencja-mit-featured</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:post_parent>1014</wp:post_parent>
+    <wp:attachment_url>https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&h=800&fit=crop</wp:attachment_url>
+    <wp:postmeta>
+      <wp:meta_key>_wp_attached_file</wp:meta_key>
+      <wp:meta_value><![CDATA[emdash-open-source-licencja-mit.jpg]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <item>
+    <title><![CDATA[Wtyczki w EmDash CMS — jak działają i czym różnią się od WordPress?]]></title>
+    <link>http://cloud-cache.local/wtyczki-emdash-cms/</link>
+    <pubDate>Sat, 22 Mar 2025 10:00:00 +0100</pubDate>
+    <dc:creator>admin</dc:creator>
+    <content:encoded><![CDATA[<p>Wtyczki to serce każdego CMS-u — pozwalają rozszerzać funkcjonalność bez modyfikacji kodu bazowego. Ale sposób, w jaki wtyczki działają w EmDash CMS, jest radykalnie inny niż w WordPress. To nie jest ewolucja — to całkowite przeprojektowanie koncepcji wtyczek od zera.</p>
+<h2>Anatomia wtyczki EmDash</h2>
+<p>Wtyczka EmDash to pakiet TypeScript zdefiniowany za pomocą funkcji definePlugin(). Każda wtyczka może zawierać: <strong>hooki</strong> (reagowanie na zdarzenia cyklu życia treści), <strong>storage</strong> (własna przestrzeń danych), <strong>ustawienia</strong> (konfiguracja w admin panelu), niestandardowe strony administracyjne, trasy API i bloki Portable Text. Rejestruje się ją w pliku astro.config.mjs — albo jako zwykłą wtyczkę (plugins), albo jako sandboxowaną (sandboxed) dla maksymalnej izolacji.</p>
+<h2>Sandboxowane vs zwykłe wtyczki</h2>
+<p>EmDash oferuje dwa tryby uruchamiania wtyczek. Wtyczki zwykłe (plugins) działają w tym samym procesie co aplikacja — mają pełny dostęp do kontekstu, ale są zaufane. Wtyczki sandboxowane (sandboxed) działają w izolowanych Dynamic Workers — muszą zadeklarować uprawnienia w manifeście i nie mogą wyjść poza przyznane możliwości. W praktyce: wtyczki od zaufanych źródeł (np. oficjalne) można uruchamiać jako zwykłe, a wtyczki trzecie warto sandboxować dla bezpieczeństwa.</p>
+<h2>Marketplace i przyszłość ekosystemu</h2>
+<p>EmDash buduje własny marketplace wtyczek (marketplace.emdashcms.com), gdzie deweloperzy mogą publikować swoje rozwiązenia. Dzięki licencji MIT wtyczki mogą mieć dowolną licencję — open source lub komercyjną. Marketplace integruje się z systemem uprawnień: przy instalacji widzisz dokładnie, jakich dostępów potrzebuje wtyczka. To zupełnie inne podejście niż marketplace WordPress, gdzie musisz zaufać deweloperowi «na słowo».</p>
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[System wtyczek EmDash CMS to rewolucja w porównaniu z WordPress. Sandboxowane środowiska, deklarowane uprawnienia i izolacja sieciowa — oto nowy standard.]]></excerpt:encoded>
+    <wp:post_id>1016</wp:post_id>
+    <wp:post_date>2025-03-22 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-22 09:00:00</wp:post_date_gmt>
+    <wp:post_name>wtyczki-emdash-cms</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <wp:comment_status>open</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <category domain="category" nicename="technologia"><![CDATA[Technologia]]></category>
+    <category domain="post_tag" nicename="emdash"><![CDATA[EmDash]]></category>
+    <category domain="post_tag" nicename="wtyczki"><![CDATA[Wtyczki]]></category>
+    <category domain="post_tag" nicename="wordpress"><![CDATA[WordPress]]></category>
+    <wp:postmeta>
+      <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+      <wp:meta_value><![CDATA[https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=1200&h=800&fit=crop]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Wtyczki w EmDash CMS — jak działają i czym różnią ]]></title>
+    <wp:post_id>1017</wp:post_id>
+    <wp:post_date>2025-03-22 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-22 09:00:00</wp:post_date_gmt>
+    <wp:post_name>wtyczki-emdash-cms-featured</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:post_parent>1016</wp:post_parent>
+    <wp:attachment_url>https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=1200&h=800&fit=crop</wp:attachment_url>
+    <wp:postmeta>
+      <wp:meta_key>_wp_attached_file</wp:meta_key>
+      <wp:meta_value><![CDATA[wtyczki-emdash-cms.jpg]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <item>
+    <title><![CDATA[EmDash CMS i sztuczna inteligencja — co potrafi AI-native CMS?]]></title>
+    <link>http://cloud-cache.local/emdash-sztuczna-inteligencja-ai/</link>
+    <pubDate>Sun, 23 Mar 2025 10:00:00 +0100</pubDate>
+    <dc:creator>admin</dc:creator>
+    <content:encoded><![CDATA[<p>WordPress powstał w 2003 roku — na długo przed erą sztucznej inteligencji. Integracja AI z WordPress wymaga wtyczek, hacków i zewnętrznych usług. <strong>EmDash CMS jest AI-native</strong> — obsługa agentów AI jest wbudowana w rdzeń systemu. Co to oznacza w praktyce?</p>
+<h2>Agent Skills — AI rozumie twój CMS</h2>
+<p>EmDash zawiera wbudowane Agent Skills — dokumenty opisujące strukturę CMS-u, dostępne API i wzorce tworzenia wtyczek. Dzięki nim agenci AI (jak Claude, GPT czy inne LLM-y) mogą zrozumieć architekturę twojej strony i pomagać w jej budowie, konfiguracji i rozwiązywaniu problemów. To nie jest generyczny chatbot — agent AI «wie», jak działa EmDash i jak budować na nim strony.</p>
+<h2>MCP Server i CLI dla agentów</h2>
+<p>EmDash obsługuje <strong>Model Context Protocol (MCP)</strong> — standard komunikacji między agentami AI a narzędziami. Dzięki temu agenci mogą programatycznie zarządzać treścią: tworzyć wpisy, edytować strony, przesyłać media, zarządzać kolekcjami i schematem. CLI EmDash (npx emdash) umożliwia wykonywanie tych operacji z linii poleceń, co sprawia, że automatyzacja zadań CMS z poziomu skryptów AI jest trywialna.</p>
+<h2>Praktyczne zastosowania AI w EmDash</h2>
+<p>Dzięki natywnej obsłudze AI możesz: automatycznie migrować treść z WordPress z konwersją niestandardowych bloków, generować opisy SEO i alt-tagi do obrazków, tworzyć szkice wpisów na podstawie notatek, budować motywy i wtyczki z pomocą agenta AI, a nawet zarządzać całą stroną z poziomu konwersacji z chatbotem. Cloudflare stawia na to, że przyszłość zarządzania treścią to symbioza ludzi i AI — a EmDash jest platformą zaprojektowaną pod ten model współpracy.</p>
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[EmDash CMS został zaprojektowany z myślą o AI od samego początku. Agent Skills, MCP server i CLI dla agentów AI — oto jak EmDash integruje się z AI.]]></excerpt:encoded>
+    <wp:post_id>1018</wp:post_id>
+    <wp:post_date>2025-03-23 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-23 09:00:00</wp:post_date_gmt>
+    <wp:post_name>emdash-sztuczna-inteligencja-ai</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <wp:comment_status>open</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <category domain="category" nicename="technologia"><![CDATA[Technologia]]></category>
+    <category domain="post_tag" nicename="emdash"><![CDATA[EmDash]]></category>
+    <category domain="post_tag" nicename="ai"><![CDATA[AI]]></category>
+    <wp:postmeta>
+      <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+      <wp:meta_value><![CDATA[https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200&h=800&fit=crop]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[EmDash CMS i sztuczna inteligencja — co potrafi AI]]></title>
+    <wp:post_id>1019</wp:post_id>
+    <wp:post_date>2025-03-23 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-23 09:00:00</wp:post_date_gmt>
+    <wp:post_name>emdash-sztuczna-inteligencja-ai-featured</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:post_parent>1018</wp:post_parent>
+    <wp:attachment_url>https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200&h=800&fit=crop</wp:attachment_url>
+    <wp:postmeta>
+      <wp:meta_key>_wp_attached_file</wp:meta_key>
+      <wp:meta_value><![CDATA[emdash-sztuczna-inteligencja-ai.jpg]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <item>
+    <title><![CDATA[Monetyzacja treści w EmDash CMS — protokół x402 i natywne płatności]]></title>
+    <link>http://cloud-cache.local/monetyzacja-tresci-x402-emdash/</link>
+    <pubDate>Mon, 24 Mar 2025 10:00:00 +0100</pubDate>
+    <dc:creator>admin</dc:creator>
+    <content:encoded><![CDATA[<p>Jak zarabiać na treściach w internecie? Tradycyjne modele to reklamy, subskrypcje lub paywall. Każdy z nich ma wady — reklamy obniżają jakość doświadczenia, subskrypcje wymagają zobowiązania od czytelnika, a paywall jest trudny do wdrożenia technicznie. EmDash CMS wprowadza <strong>protokół x402</strong> — otwarty standard natywnych płatności internetowych, który zmienia zasady gry.</p>
+<h2>Czym jest protokół x402?</h2>
+<p>x402 to otwarty standard oparty na kodzie statusu HTTP 402 Payment Required — kodzie, który istnieje w specyfikacji HTTP od początku, ale nigdy nie został szeroko wykorzystany. Protokół x402 definiuje sposób, w jaki serwer może zażądać płatności za dostęp do treści, a przeglądarka (lub klient) może tę płatność zrealizować bez przekierowań do zewnętrznych systemów płatności.</p>
+<h2>Pay-per-use zamiast subskrypcji</h2>
+<p>Największa zaleta x402 w EmDash to model <strong>pay-per-use</strong> — czytelnik płaci tylko za treść, którą chce przeczytać, bez konieczności wykupywania subskrypcji. Jako twórca treści nie musisz programować systemu płatności — EmDash obsługuje to natywnie. Wystarczy oznaczyć wpis jako płatny i określić cenę. To otwiera monetyzację dla twórców, którzy nie mają zespołu technicznego do wdrożenia paywall.</p>
+<h2>Co to oznacza dla polskich twórców?</h2>
+<p>Dla polskich blogerów, dziennikarzy i twórców treści premium, x402 w EmDash to szansa na monetyzację bez pośredników. Nie potrzebujesz Patreon, Substack ani WooCommerce — płatności są natywną częścią CMS-u. Protokół jest wciąż w fazie wczesnej, ale sam fakt, że Cloudflare buduje go jako standard internetowy, daje mu ogromne szanse na szeroką adopcję. Warto śledzić rozwój x402, bo może to zmienić sposób, w jaki zarabiamy na treściach w sieci.</p>
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[EmDash CMS ma wbudowaną obsługę płatności za treści przez protokół x402. Pay-per-use bez subskrypcji, bez programowania — to przełom dla twórców treści.]]></excerpt:encoded>
+    <wp:post_id>1020</wp:post_id>
+    <wp:post_date>2025-03-24 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-24 09:00:00</wp:post_date_gmt>
+    <wp:post_name>monetyzacja-tresci-x402-emdash</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <wp:comment_status>open</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <category domain="category" nicename="technologia"><![CDATA[Technologia]]></category>
+    <category domain="post_tag" nicename="emdash"><![CDATA[EmDash]]></category>
+    <wp:postmeta>
+      <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+      <wp:meta_value><![CDATA[https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&h=800&fit=crop]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Monetyzacja treści w EmDash CMS — protokół x402 i ]]></title>
+    <wp:post_id>1021</wp:post_id>
+    <wp:post_date>2025-03-24 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-24 09:00:00</wp:post_date_gmt>
+    <wp:post_name>monetyzacja-tresci-x402-emdash-featured</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:post_parent>1020</wp:post_parent>
+    <wp:attachment_url>https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&h=800&fit=crop</wp:attachment_url>
+    <wp:postmeta>
+      <wp:meta_key>_wp_attached_file</wp:meta_key>
+      <wp:meta_value><![CDATA[monetyzacja-tresci-x402-emdash.jpg]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <item>
+    <title><![CDATA[Architektura EmDash CMS — TypeScript, Astro i nowoczesny stack technologiczny]]></title>
+    <link>http://cloud-cache.local/architektura-emdash-typescript-astro/</link>
+    <pubDate>Tue, 25 Mar 2025 10:00:00 +0100</pubDate>
+    <dc:creator>admin</dc:creator>
+    <content:encoded><![CDATA[<p>EmDash CMS nie jest kolejnym CMS-em napisanym «na szybko». Jego architektura jest przemyślana od podstaw, by wykorzystać najlepsze narzędzia nowoczesnego web developmentu. Zaglądamy pod maskę i wyjaśniamy, dlaczego wybrane zostały właśnie te technologie.</p>
+<h2>TypeScript — bezpieczeństwo typów od A do Z</h2>
+<p>Cały EmDash jest napisany w <strong>TypeScript</strong> — od rdzenia CMS, przez wtyczki, po motywy. To oznacza, że błędy typów są wykrywane na etapie kompilacji, a nie w produkcji. Komenda npx emdash types generuje typy TypeScript na podstawie schematu bazy danych, więc IDE podpowiada ci dokładne pola i typy danych twoich kolekcji. Jeśli twój seed definiuje pole «title» typu string — TypeScript wie o tym i nie pozwoli ci traktować go jako number.</p>
+<h2>Astro 6.0 — framework zoptymalizowany pod treść</h2>
+<p>EmDash jest zbudowany na frameworku <strong>Astro</strong> — specjalnie zaprojektowanym do budowy stron opartych na treści. Astro domyślnie generuje czysty HTML bez JavaScriptu — interaktywne komponenty (np. React) są ładowane tylko tam, gdzie są potrzebne (architektura «islands»). To przekłada się na minimalny rozmiar stron i doskonałą wydajność. W EmDash motywy to po prostu projekty Astro — z routami, layoutami, komponentami i stylami. Jeśli znasz Astro, znasz już większość EmDash.</p>
+<h2>Portable Text — treść jako strukturalne dane</h2>
+<p>Zamiast HTML-a (jak WordPress) EmDash przechowuje treść w formacie <strong>Portable Text</strong> — strukturalnym JSON-ie, gdzie każdy akapit, nagłówek, blok kodu czy cytat jest osobnym obiektem z typem i metadanymi. To daje ogromną elastyczność: ta sama treść może być renderowana jako HTML na stronie, markdown w RSS, czy czysty tekst w powiadomieniu email. Edytor w admin panelu pracuje natywnie w Portable Text, więc twórcy treści nigdy nie widzą surowego JSON-a — mają wygodny edytor WYSIWYG.</p>
+<h2>Baza danych i storage</h2>
+<p>Na Cloudflare EmDash używa D1 (SQLite na edge) jako bazy danych i R2 (object storage kompatybilny z S3) do przechowywania mediów. Lokalnie można używać zwykłej bazy SQLite. Schema jest przechowywana w bazie danych (nie w kodzie) — co oznacza, że możesz zmieniać strukturę kolekcji z poziomu admin panelu bez modyfikowania kodu. Plik seed.json definiuje początkową strukturę i zawartość, ale potem schema żyje w bazie i może ewoluować niezależnie.</p>
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[Zaglądamy pod maskę EmDash CMS: TypeScript, Astro 6.0, Portable Text, D1, R2 — jak te technologie współpracują, by tworzyć nowoczesny CMS?]]></excerpt:encoded>
+    <wp:post_id>1022</wp:post_id>
+    <wp:post_date>2025-03-25 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-25 09:00:00</wp:post_date_gmt>
+    <wp:post_name>architektura-emdash-typescript-astro</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <wp:comment_status>open</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <category domain="category" nicename="technologia"><![CDATA[Technologia]]></category>
+    <category domain="post_tag" nicename="emdash"><![CDATA[EmDash]]></category>
+    <category domain="post_tag" nicename="typescript"><![CDATA[TypeScript]]></category>
+    <category domain="post_tag" nicename="astro"><![CDATA[Astro]]></category>
+    <wp:postmeta>
+      <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+      <wp:meta_value><![CDATA[https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=800&fit=crop]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Architektura EmDash CMS — TypeScript, Astro i nowo]]></title>
+    <wp:post_id>1023</wp:post_id>
+    <wp:post_date>2025-03-25 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-25 09:00:00</wp:post_date_gmt>
+    <wp:post_name>architektura-emdash-typescript-astro-featured</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:post_parent>1022</wp:post_parent>
+    <wp:attachment_url>https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=800&fit=crop</wp:attachment_url>
+    <wp:postmeta>
+      <wp:meta_key>_wp_attached_file</wp:meta_key>
+      <wp:meta_value><![CDATA[architektura-emdash-typescript-astro.jpg]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+  <item>
+    <title><![CDATA[Dlaczego EmDash CMS to przyszłość zarządzania treścią w internecie?]]></title>
+    <link>http://cloud-cache.local/przyszlosc-cms-emdash/</link>
+    <pubDate>Wed, 26 Mar 2025 10:00:00 +0100</pubDate>
+    <dc:creator>admin</dc:creator>
+    <content:encoded><![CDATA[<p>WordPress ma ponad 20 lat. To fenomenalne osiągnięcie — niewiele projektów open source przetrwało tak długo na szczycie. Ale internet w 2025 roku wygląda zupełnie inaczej niż w 2003, kiedy WordPress powstawał. Serwery fizyczne ustąpiły miejsca chmurze. Statyczne strony wróciły w nowej formie. AI stało się narzędziem codziennej pracy. I powstał EmDash CMS — system zaprojektowany od zera pod te nowe realia.</p>
+<h2>Lekcje z przeszłości</h2>
+<p>EmDash nie jest forkiem WordPress — jest odpowiedzią na jego problemy. Cloudflare przeanalizował dwie dekady doświadczeń z WordPress i zidentyfikował fundamentalne problemy: niebezpieczne wtyczki, monolityczna architektura, brak natywnych płatności, trudna skalowalność. Zamiast łatać istniejący system, stworzyli nowy — korzystając z wiedzy, czego nie robić. To świadoma decyzja: lepiej zbudować od zera, niż ciągnąć techniczny dług kolejne 20 lat.</p>
+<h2>Trzy filary nowego CMS-u</h2>
+<p>Pierwszy filar to <strong>bezpieczeństwo</strong> — sandboxowane wtyczki, passkey zamiast haseł, izolacja sieciowa. Drugi filar to <strong>wydajność</strong> — serverless na edge, zero zimnych startów, automatyczne skalowanie. Trzeci filar to <strong>AI-native design</strong> — wbudowane Agent Skills, MCP server, CLI dla agentów. Te trzy filary tworzą fundament, na którym można budować przyszłość zarządzania treścią — nie tylko strony internetowe, ale całe platformy treściowe z płatnościami, automatyzacją i inteligentnym zarządzaniem.</p>
+<h2>Czy EmDash zastąpi WordPress?</h2>
+<p>Nie od razu — i prawdopodobnie nie całkowicie. WordPress ma ogromny ekosystem, miliony stron i społeczność, która go rozwija. Ale EmDash wyznacza kierunek, w którym zmierza branża CMS. Za 5 lat będziemy oczekiwać od CMS-u bezpiecznych wtyczek, natywnych płatności i integracji z AI jako standardu. EmDash jest pierwszy, który te oczekiwania spełnia już dziś. Dla nowych projektów, szczególnie tych stawiających na bezpieczeństwo i nowoczesny stack — EmDash jest naturalnym wyborem. I to jest przyszłość.</p>
+]]></content:encoded>
+    <excerpt:encoded><![CDATA[Od PHP do serverless, od luk w wtyczkach do sandboxów, od ręcznego zarządzania do AI — EmDash CMS to wizja przyszłości CMS. Oto dlaczego.]]></excerpt:encoded>
+    <wp:post_id>1024</wp:post_id>
+    <wp:post_date>2025-03-26 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-26 09:00:00</wp:post_date_gmt>
+    <wp:post_name>przyszlosc-cms-emdash</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_type>post</wp:post_type>
+    <wp:comment_status>open</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <category domain="category" nicename="wprowadzenie"><![CDATA[Wprowadzenie]]></category>
+    <category domain="post_tag" nicename="emdash"><![CDATA[EmDash]]></category>
+    <category domain="post_tag" nicename="serverless"><![CDATA[Serverless]]></category>
+    <category domain="post_tag" nicename="ai"><![CDATA[AI]]></category>
+    <wp:postmeta>
+      <wp:meta_key>_thumbnail_ext_url</wp:meta_key>
+      <wp:meta_value><![CDATA[https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&h=800&fit=crop]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Dlaczego EmDash CMS to przyszłość zarządzania treś]]></title>
+    <wp:post_id>1025</wp:post_id>
+    <wp:post_date>2025-03-26 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-26 09:00:00</wp:post_date_gmt>
+    <wp:post_name>przyszlosc-cms-emdash-featured</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:post_parent>1024</wp:post_parent>
+    <wp:attachment_url>https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&h=800&fit=crop</wp:attachment_url>
+    <wp:postmeta>
+      <wp:meta_key>_wp_attached_file</wp:meta_key>
+      <wp:meta_value><![CDATA[przyszlosc-cms-emdash.jpg]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+
+</channel>
+</rss>
